@@ -1,0 +1,8 @@
+# Versions used in the completed experiments; Python 3.11.16.
+# Local torch/torchvision wheels were built for CUDA 13.0 (+cu130).
+# The experiments use --device cpu by default.
+torch==2.14.0
+torchvision==0.29.0
+numpy==2.4.6
+matplotlib==3.11.2
+scikit-learn==1.9.1

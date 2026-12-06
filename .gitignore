@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+
+# Local credentials and editor settings
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Downloaded data and generated experiment artifacts
+data/
+outputs/
+*.pt
+*.pth
+*.ckpt
+
+# Future project dependencies and build outputs
+node_modules/
+dist/
+build/
