@@ -1,5 +1,5 @@
-# 课程项目
+# 课程 AI 项目：拾音（ai-playlist-curator）
 
-此目录预留给后续课程项目，目前尚未上传项目代码。
+由于课程 AI 项目为完整的前后端与本地多模态音频推理系统，为保持仓库结构清晰，项目源码独立托管于以下仓库：
 
-后续可在此目录放入完整源码、项目报告和 Demo，并补充安装方法、启动命令与演示说明。
+- GitHub 仓库：https://github.com/lzcxvfs-maker/ai-playlist-curator
