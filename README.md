@@ -1,14 +1,14 @@
 # 深度学习课程
 
-本仓库保存四次课程实验的完整代码，并预留课程项目目录。
+本仓库保存四次课程实验的完整代码，课程 AI 项目托管于独立仓库。
 
-| 实验 | 内容 | 代码 |
+| 项目 | 内容 | 代码 |
 | --- | --- | --- |
 | 实验一 | PyTorch 基础与梯度下降比较 | [lab1.py](labs/lab1.py) |
 | 实验二 | 多元线性回归与逻辑回归 | [lab2.py](labs/lab2.py) |
 | 实验三 | 全连接网络与卷积网络分类：Iris、MNIST、CIFAR-10 | [lab3.py](labs/lab3.py) |
 | 实验四 | RNN 与 LSTM 字符级文本生成 | [lab4.py](labs/lab4.py) |
-| 课程项目 | 预留，后续上传项目代码和演示材料 | [project/](project/) |
+| 课程 AI 项目 | 拾音（ai-playlist-curator）——本地多模态 AI 智能歌单整理系统 | [独立仓库](https://github.com/lzcxvfs-maker/ai-playlist-curator)（另见 [project/README.md](project/README.md)） |
 
 实验代码以课程学习包为基础，保留了原有 TODO 编号，编号对应的实现已完成。`lab_utils.py` 是共用训练与结果保存工具，`corpus.txt` 是实验四使用的语料。
 
